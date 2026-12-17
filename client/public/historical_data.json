@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-11-17",
-    "risk_score": 60.91,
-    "vix": 22.91,
-    "unemployment": 4.0,
-    "inflation": 337.2
-  },
-  {
     "date": "2026-11-18",
     "risk_score": 63.46,
     "vix": 25.46,
@@ -148,64 +141,71 @@
   },
   {
     "date": "2026-12-08",
-    "risk_score": 62.61,
-    "vix": 24.61,
+    "risk_score": 63.4,
+    "vix": 25.4,
     "unemployment": 4.0,
     "inflation": 337.2
   },
   {
     "date": "2026-12-09",
-    "risk_score": 62.61,
-    "vix": 24.61,
+    "risk_score": 63.4,
+    "vix": 25.4,
     "unemployment": 4.0,
     "inflation": 337.2
   },
   {
     "date": "2026-12-10",
-    "risk_score": 62.61,
-    "vix": 24.61,
+    "risk_score": 63.4,
+    "vix": 25.4,
     "unemployment": 4.0,
     "inflation": 337.2
   },
   {
     "date": "2026-12-11",
-    "risk_score": 62.61,
-    "vix": 24.61,
+    "risk_score": 63.4,
+    "vix": 25.4,
     "unemployment": 4.0,
     "inflation": 337.2
   },
   {
     "date": "2026-12-12",
-    "risk_score": 62.61,
-    "vix": 24.61,
+    "risk_score": 63.4,
+    "vix": 25.4,
     "unemployment": 4.0,
     "inflation": 337.2
   },
   {
     "date": "2026-12-13",
-    "risk_score": 62.61,
-    "vix": 24.61,
+    "risk_score": 63.4,
+    "vix": 25.4,
     "unemployment": 4.0,
     "inflation": 337.2
   },
   {
     "date": "2026-12-14",
-    "risk_score": 62.61,
-    "vix": 24.61,
+    "risk_score": 63.4,
+    "vix": 25.4,
     "unemployment": 4.0,
     "inflation": 337.2
   },
   {
     "date": "2026-12-15",
-    "risk_score": 62.61,
-    "vix": 24.61,
+    "risk_score": 63.4,
+    "vix": 25.4,
     "unemployment": 4.0,
     "inflation": 337.2
   },
   {
     "date": "2026-12-16",
-    "risk_score": 62.61,
-    "vix": 24.61,
+    "risk_score": 63.4,
+    "vix": 25.4,
+    "unemployment": 4.0,
+    "inflation": 337.2
+  },
+  {
+    "date": "2026-12-17",
+    "risk_score": 63.4,
+    "vix": 25.4,
     "unemployment": 4.0,
     "inflation": 337.2
   }
