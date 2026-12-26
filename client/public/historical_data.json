@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-11-26",
-    "risk_score": 66.29,
-    "vix": 28.29,
-    "unemployment": 4.0,
-    "inflation": 337.2
-  },
-  {
     "date": "2026-11-27",
     "risk_score": 64.8,
     "vix": 26.8,
@@ -204,6 +197,13 @@
   },
   {
     "date": "2026-12-25",
+    "risk_score": 53.68,
+    "vix": 15.68,
+    "unemployment": 4.0,
+    "inflation": 337.2
+  },
+  {
+    "date": "2026-12-26",
     "risk_score": 53.68,
     "vix": 15.68,
     "unemployment": 4.0,
