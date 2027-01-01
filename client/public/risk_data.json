@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-31",
-  "risk_score": 45.55,
+  "date": "2027-01-01",
+  "risk_score": 46.82,
   "indicators": {
-    "vix": 15.55,
+    "vix": 16.82,
     "unemployment": 4,
     "inflation": 3,
     "market_volatility": 15
